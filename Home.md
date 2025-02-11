@@ -41,10 +41,19 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ### Presentation (Sprint Reviews)
 
 ### Sprint 0
+* [Deliverable 1 Presentation Recording (Link)](https://www.youtube.com/watch?v=1IR48LZUeLI)
+* [Deliverable 1 Presentation Recording (Video)]()
+* [Deliverable 1 Presentation Slides (PDF)](https://github.com/user-attachments/files/18744052/Sprint.0.pdf)
+* [Deliverable 1 Presentation Slides (Power Point)](https://paceuniversity-my.sharepoint.com/:p:/r/personal/kc25295n_pace_edu/_layouts/15/Doc.aspx?sourcedoc=%7BF6D28F56-68CF-47EB-9E1C-B017C28B3BFB%7D&file=Sprint%200.pptx&action=edit&mobileredirect=true&wdOrigin=OUTLOOK-METAOS.FILEBROWSER.FILES-FOLDER)
 
 ***
 ## Retrospectives
 ### Sprint 0
+* [Retrospective Link](https://www.youtube.com/watch?v=_7VIhyDu7aU)
+* [Retrospective Video]()
+
+***
+## Team Working Agreement
 
 ***
 
