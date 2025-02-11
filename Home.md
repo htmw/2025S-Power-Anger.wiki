@@ -1,6 +1,8 @@
 # GuideSense​ wiki -  Pace University Capstone Project (Spring 2025)
 <img width="280" hight="280" alt="Afziya" src="https://github.com/user-attachments/assets/8feb4562-1009-4786-be11-a3b240118d8e">
 
+Contact us at: powerangers2250@gmail.com
+
 ***
 ## Project Description
 This innovative web app leverages computer vision and machine learning to provide real-time audio guidance, identifying objects, obstacles, and crosswalks for the blind and visually impaired. ​
