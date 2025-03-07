@@ -27,7 +27,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 |:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|
 |<img width="180" hight="180" alt="Afziya" src="https://github.com/user-attachments/assets/bc8e4865-1518-4a09-8a00-99166a7c71ff">|<img width="180" hight="180" alt="Kaiyin" src="https://github.com/user-attachments/assets/f42b7c93-e7f6-4e6e-ace1-b7b15c8224d2">|<img width="180" hight="180" alt="Ritesh" src="https://github.com/user-attachments/assets/474d0135-0cf1-43a6-8c6b-8a18100c9f51">|<img width="180" hight="180" alt="Dinesh" src="https://github.com/user-attachments/assets/e6892c9f-0bf3-453c-af36-ee44835afac6">|
 | Afziya Waknis | Kaiyin Chen | Ritesh Singh | Dinesh Gopi Sunkara​ |
-| Project Manager | Database Administrator​ | DevOps​ | Scrum Master​ |
+| Project Manager / Developer | Database Administrator​ | Developer​ | Developer​ |
 | Aw14091n@pace.edu​ | Kaiyin.chen@pace.edu | Ritesh.singh@pace.edu​ | Ds46669n@pace.edu​ |
 
 | | | | |
@@ -43,16 +43,26 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ### Presentation (Sprint Reviews)
 
 ### Sprint 0
-* [Deliverable 1 Presentation Recording (Link)](https://www.youtube.com/watch?v=1IR48LZUeLI)
-* [Deliverable 1 Presentation Recording (Video)](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.mp4)
-* [Deliverable 1 Presentation Slides (PDF)](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf)
-* [Deliverable 1 Presentation Slides (Power Point)](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20-%20Deliverable%201%20Presentation.pptx)
+* [Watch Deliverable 1 Presentation Recording](https://www.youtube.com/watch?v=1IR48LZUeLI)
+* [Download Deliverable 1 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.mp4)
+* [Watch Deliverable 1 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf)
+* [Download Deliverable 1 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20-%20Deliverable%201%20Presentation.pptx)
+
+### Sprint 1
+* [Watch Deliverable 2 Presentation Recording](https://www.youtube.com/watch?v=1IR48LZUeLI)
+* [Download Deliverable 2 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.mp4)
+* [Watch Deliverable 2 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf)
+* [Download Deliverable 2 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20-%20Deliverable%201%20Presentation.pptx)
 
 ***
 ## Retrospectives
 ### Sprint 0
-* [Retrospective Link](https://www.youtube.com/watch?v=_7VIhyDu7aU)
-* [Retrospective Video](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Retrospective.mp4)
+* [Watch Retrospective 0](https://www.youtube.com/watch?v=_7VIhyDu7aU)
+* [Download Retrospective 0](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Retrospective.mp4)
+
+### Sprint 1
+* [Watch Retrospective 1](https://www.youtube.com/watch?v=_7VIhyDu7aU)
+* [Download Retrospective 1](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Retrospective.mp4)
 
 ***
 ## Team Working Agreement
