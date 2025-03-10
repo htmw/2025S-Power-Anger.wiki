@@ -60,22 +60,22 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ***
 ## Sprint Planning
 ### Sprint 1
-* [Watch Sprint Planning 1](https://www.youtube.com/watch?v=tm8P_HlbJmk)
-* [Download Sprint Planning 1](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20-%20Sprint%20Planning.mp4)
+* [Watch Sprint Planning 1 Recording](https://www.youtube.com/watch?v=tm8P_HlbJmk)
+* [Download Sprint Planning 1 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20-%20Sprint%20Planning.mp4)
 
 ### Sprint 2
-* [Watch Sprint Planning 2](https://www.youtube.com/watch?v=Qo5n03xl1vA)
-* [Download Sprint Planning 2](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Spint%202%20-%20Sprint%20Planning.mp4)
+* [Watch Sprint Planning 2 Recording](https://www.youtube.com/watch?v=Qo5n03xl1vA)
+* [Download Sprint Planning 2 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Spint%202%20-%20Sprint%20Planning.mp4)
 
 ***
 ## Retrospectives
 ### Sprint 0
-* [Watch Retrospective 0](https://www.youtube.com/watch?v=_7VIhyDu7aU)
-* [Download Retrospective 0](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Retrospective.mp4)
+* [Watch Retrospective 0 Recording](https://www.youtube.com/watch?v=_7VIhyDu7aU)
+* [Download Retrospective 0 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Retrospective.mp4)
 
 ### Sprint 1
-* [Watch Retrospective 1](https://www.youtube.com/watch?v=hBCGcYufyhU)
-* [Download Retrospective 1](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Spint%201%20-%20Retrospective.mp4)
+* [Watch Retrospective 1 Recording](https://www.youtube.com/watch?v=hBCGcYufyhU)
+* [Download Retrospective 1 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Spint%201%20-%20Retrospective.mp4)
 
 ***
 ## Design Diagrams
