@@ -3,6 +3,8 @@
 
 Contact us at: powerangers2250@gmail.com
 
+YouTube Channel: [PowerAngers2025](https://www.youtube.com/@PowerAngers2025)
+
 ***
 ## Project Description
 This innovative web app leverages computer vision and machine learning to provide real-time audio guidance, identifying objects, obstacles, and crosswalks for the blind and visually impaired. ​
