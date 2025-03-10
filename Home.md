@@ -50,7 +50,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ### Sprint 0
 * [Watch Deliverable 1 Presentation Recording](https://www.youtube.com/watch?v=1IR48LZUeLI)
 * [Download Deliverable 1 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Videos/Sprint%200/Sprint%200%20Deliverable%201%20Presentation.mp4)
-* [Watch Deliverable 1 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf)
+* [View Deliverable 1 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20Presentation.pdf)
 * [Download Deliverable 1 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%200/Sprint%200%20-%20Deliverable%201%20Presentation.pptx)
 
 ### Sprint 1
