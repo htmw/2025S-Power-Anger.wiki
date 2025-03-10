@@ -37,6 +37,9 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 | Backend Developer | Developer Lead​ | Quality Analyst​ | Frontend Developer​ |
 | Rm36294n@pace.edu​ | Vaibhav.thapliyal6@gmail.com​ | Mj34564n@pace.edu​ | Hs75142n@pace.edu​ |
 
+***
+## Team Working Agreement
+* [Team Working Agreement (PDF)](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Team%20Agreement/Team%20agreement.pdf)
 
 ***
 ## Sprint 2025 Deliverables
@@ -75,8 +78,20 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [Download Retrospective 1](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Spint%201%20-%20Retrospective.mp4)
 
 ***
-## Team Working Agreement
-* [Team Working Agreement (PDF)](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Team%20Agreement/Team%20agreement.pdf)
+## Design Diagrams
+* [Architecture Diagram](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Diagrams/Architecture%20Diagram.png)
+* [Class Diagram](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Diagrams/Class%20Diagram.png)
+* [Context Diagram](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Diagrams/Context%20Diagram.png)
+* [ER Diagram](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Diagrams/ER%20Diagram.png)
+* [Sequence Diagram](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Diagrams/Sequence%20Diagram.png)
+* [State Diagram](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Diagrams/State%20Diagram.png)
+
+***
+## Personas
+* [Persona One: The Independent Blind User](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Personas/1%20-%20The%20Independent%20Blind%20User%20%E2%80%8B.png)
+* [Persona Two: The Concerned Family Member​](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Personas/2%20-%20The%20Concerned%20Family%20Member%E2%80%8B.png)
+* [Persona Three: Partially sighted Teenager​](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Personas/3%20-%20Partially%20sighted%20Teenager%E2%80%8B.png)
+
 ***
 
 ## Languages and Tools
