@@ -58,6 +58,8 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [Download Deliverable 2 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20-%20Presentation.mp4)
 * [View Deliverable 2 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20-%20Delivarable.pdf)
 * [Download Deliverable 2 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20-%20Presentation.pptx)
+* [View Deliverable 2 Demo](https://www.youtube.com/watch?v=JVn5aRaHuoM&t=1s)
+* [Download Deliverable 2 Demo](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20-%20Demo.mp4)
 
 ***
 ## Sprint Planning
