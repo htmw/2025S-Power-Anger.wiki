@@ -29,7 +29,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 |:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|
 |<img width="180" hight="180" alt="Afziya" src="https://github.com/user-attachments/assets/bc8e4865-1518-4a09-8a00-99166a7c71ff">|<img width="180" hight="180" alt="Kaiyin" src="https://github.com/user-attachments/assets/f42b7c93-e7f6-4e6e-ace1-b7b15c8224d2">|<img width="180" hight="180" alt="Ritesh" src="https://github.com/user-attachments/assets/474d0135-0cf1-43a6-8c6b-8a18100c9f51">|<img width="180" hight="180" alt="Dinesh" src="https://github.com/user-attachments/assets/e6892c9f-0bf3-453c-af36-ee44835afac6">|
 | Afziya Waknis | Kaiyin Chen | Ritesh Singh | Dinesh Gopi Sunkara​ |
-| Project Manager / Developer | Database Administrator​ | Developer​ | Developer​ |
+| Project Manager / Developer | Database Administrator​ | DevOps Engineer​​ | Developer​ |
 | Aw14091n@pace.edu​ | Kaiyin.chen@pace.edu | Ritesh.singh@pace.edu​ | Ds46669n@pace.edu​ |
 
 | | | | |
