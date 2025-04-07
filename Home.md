@@ -61,6 +61,12 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [View Deliverable 2 Demo](https://www.youtube.com/watch?v=JVn5aRaHuoM&t=1s)
 * [Download Deliverable 2 Demo](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20-%20Demo.mp4)
 
+### Sprint 2
+* [Watch Deliverable 3 Presentation Recording](https://www.youtube.com/watch?v=cLG7i_YVZcQ)
+* [Download Deliverable 3 Presentation Recording]()
+* [View Deliverable 3 Presentation Slides]()
+* [Download Deliverable 3 Presentation Slides]()
+
 ***
 ## Sprint Planning
 ### Sprint 1
@@ -71,6 +77,10 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [Watch Sprint Planning 2 Recording](https://www.youtube.com/watch?v=Qo5n03xl1vA)
 * [Download Sprint Planning 2 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Spint%202%20-%20Sprint%20Planning.mp4)
 
+### Sprint 3
+* [Watch Sprint Planning 3 Recording](https://www.youtube.com/watch?v=SpVIuD4nkQY)
+* [Download Sprint Planning 3 Recording]()
+
 ***
 ## Retrospectives
 ### Sprint 0
@@ -80,6 +90,10 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ### Sprint 1
 * [Watch Retrospective 1 Recording](https://www.youtube.com/watch?v=hBCGcYufyhU)
 * [Download Retrospective 1 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Spint%201%20-%20Retrospective.mp4)
+
+### Sprint 2
+* [Watch Retrospective 2 Recording](https://www.youtube.com/watch?v=ebyzGw_5c5g)
+* [Download Retrospective 2 Recording]()
 
 ***
 ## Design Diagrams
