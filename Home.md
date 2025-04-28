@@ -102,9 +102,9 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 
 ### Sprint 3
 * [Watch Deliverable 4 Presentation Recording](https://www.youtube.com/watch?v=tmw7d6KcAX0)
-* [Download Deliverable 4 Presentation Recording](NEED)
-* [View Deliverable 4 Presentation Slides](NEED)
-* [Download Deliverable 4 Presentation Slides](NEED)
+* [Download Deliverable 4 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/GuideSense%20-%20Sprint%203%20Presentation.mp4)
+* [View Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/Team%204_Sprint%203%20-%20Presentation%20Slides.pdf)
+* [Download Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/Team%204_Sprint%203%20-%20Presentation%20Slides.pptx)
 * [View Deliverable 4 Demo](NEED)
 * [Download Deliverable 4 Demo](NEED)
 
@@ -138,7 +138,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 
 ### Sprint 3
 * [Watch Retrospective 3 Recording](https://www.youtube.com/watch?v=45YtN2r7qI8)
-* [Download Retrospective 3 Recording](NEED)
+* [Download Retrospective 3 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/GuideSense%20-%20Sprint%203%20Retrospective.mp4)
 
 ***
 ## Design Diagrams
@@ -157,12 +157,12 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [Persona Three: Partially sighted Teenager​](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Personas/3%20-%20Partially%20sighted%20Teenager%E2%80%8B.png)
 
 ## User Stories
-* [View User Stories](NEED)
-* [Download User Stories](NEED)
+* [View User Stories](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%20Plannings/GuideSense%20-%20Sprint%20Plannings.pdf)
+* [Download User Stories](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%20Plannings/GuideSense%20-%20Sprint%20Plannings.xlsx)
 
 ## Application Test Cases
-* [View Test Cases](NEED)
-* [Download Test Cases](NEED)
+* [View Test Cases](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Test%20Cases/GuideSense%20-%20Test%20Cases.pdf)
+* [Download Test Cases](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Test%20Cases/GuideSense%20-%20Test%20Cases.xlsx)
 
 
 
