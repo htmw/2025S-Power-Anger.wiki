@@ -24,6 +24,15 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 
 ***
 
+## Languages and Tools
+### Programming Languages and Frameworks
+<a href="https://nodejs.org/en"><img width="80" hight="80" alt="NodeJs Logo" src="https://github.com/user-attachments/assets/07db2ccb-9936-4bf5-914e-299cb9da68bc"></a>&nbsp; &nbsp;<a href="https://react.dev/"><img width="80" hight="80" alt="ReactJs Logo" src="https://github.com/user-attachments/assets/5efb9a59-5a37-4d77-a7fb-c32c013f0112"></a>&nbsp; &nbsp;<a href="https://www.mongodb.com/"><img width="80" hight="80" alt="mangoDb Logo" src="https://github.com/user-attachments/assets/b33e9109-97d2-40e6-a150-66f1506397c6"></a>&nbsp; &nbsp;<a href="https://www.python.org/"><img width="80" hight="80" alt="Python Logo" src="https://github.com/user-attachments/assets/8c04ca8a-ae8c-4c56-8df1-7f7e47892e0f"></a>&nbsp; &nbsp;<a href="https://aws.amazon.com/"><img width="80" hight="80" alt="AWS Logo" src="https://github.com/user-attachments/assets/3c7b13b0-ea34-485d-b71c-f0f01e358c5d"></a>&nbsp; &nbsp;<a href="https://clerk.com/"><img width="80" hight="80" alt="AWS Logo" src="https://github.com/user-attachments/assets/dba57df7-27d2-4f0a-b379-54f04ccd8087"></a>&nbsp; &nbsp;
+
+### Tools
+<a href="https://github.com"><img width="80" hight="80" alt="GitHub Logo" src="https://user-images.githubusercontent.com/79156500/159713807-06fd77bf-9e89-44f5-b4f2-7a05e18e6910.png"></a>&nbsp; &nbsp;<a href="https://www.atlassian.com/software/jira"><img width="80" hight="80" alt="Jira Logo" src="https://github.com/user-attachments/assets/e43367da-90bd-42e2-85ed-6e6aa9d74d78"></a>&nbsp; &nbsp;<a href="https://ideaboardz.com/"><img width="80" hight="80" alt="ideaboard Logo" src="https://github.com/user-attachments/assets/c995b85b-ead4-4a4e-ad3d-8c090f76b560"></a>&nbsp; &nbsp;<a href="https://www.whatsapp.com/"><img width="80" hight="80" alt="Whatsapp Logo" src="https://github.com/user-attachments/assets/e0156dc1-51f3-4f6b-b0ff-ac22a450aad0"></a>&nbsp; &nbsp;<a href="https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage"><img width="80" hight="80" alt="OneDrive Logo" src="https://github.com/user-attachments/assets/de3ca5fc-48db-49dd-8619-d838ab08ea5f"></a>&nbsp; &nbsp;<a href="https://www.zoom.com/"><img width="80" hight="80" alt="Zoom Logo" src="https://github.com/user-attachments/assets/5c66f4f7-a765-4ab9-81a3-87ad75df4418"></a>
+
+***
+
 ## Power-Anger - Team Members
 | | | | |
 |:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|
@@ -154,16 +163,6 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ## Application Test Cases
 * [View Test Cases](NEED)
 * [Download Test Cases](NEED)
-***
-
-## Languages and Tools
-### Programming Languages and Frameworks
-<a href="https://nodejs.org/en"><img width="80" hight="80" alt="NodeJs Logo" src="https://github.com/user-attachments/assets/07db2ccb-9936-4bf5-914e-299cb9da68bc"></a>&nbsp; &nbsp;<a href="https://react.dev/"><img width="80" hight="80" alt="ReactJs Logo" src="https://github.com/user-attachments/assets/5efb9a59-5a37-4d77-a7fb-c32c013f0112"></a>&nbsp; &nbsp;<a href="https://www.mongodb.com/"><img width="80" hight="80" alt="mangoDb Logo" src="https://github.com/user-attachments/assets/b33e9109-97d2-40e6-a150-66f1506397c6"></a>&nbsp; &nbsp;<a href="https://www.python.org/"><img width="80" hight="80" alt="Python Logo" src="https://github.com/user-attachments/assets/8c04ca8a-ae8c-4c56-8df1-7f7e47892e0f"></a>&nbsp; &nbsp;<a href="https://aws.amazon.com/"><img width="80" hight="80" alt="AWS Logo" src="https://github.com/user-attachments/assets/3c7b13b0-ea34-485d-b71c-f0f01e358c5d"></a>&nbsp; &nbsp;<a href="https://clerk.com/"><img width="80" hight="80" alt="AWS Logo" src="https://github.com/user-attachments/assets/dba57df7-27d2-4f0a-b379-54f04ccd8087"></a>&nbsp; &nbsp;
-
-
-### Tools
-<a href="https://github.com"><img width="80" hight="80" alt="GitHub Logo" src="https://user-images.githubusercontent.com/79156500/159713807-06fd77bf-9e89-44f5-b4f2-7a05e18e6910.png"></a>&nbsp; &nbsp;<a href="https://www.atlassian.com/software/jira"><img width="80" hight="80" alt="Jira Logo" src="https://github.com/user-attachments/assets/e43367da-90bd-42e2-85ed-6e6aa9d74d78"></a>&nbsp; &nbsp;<a href="https://ideaboardz.com/"><img width="80" hight="80" alt="ideaboard Logo" src="https://github.com/user-attachments/assets/c995b85b-ead4-4a4e-ad3d-8c090f76b560"></a>&nbsp; &nbsp;<a href="https://www.whatsapp.com/"><img width="80" hight="80" alt="Whatsapp Logo" src="https://github.com/user-attachments/assets/e0156dc1-51f3-4f6b-b0ff-ac22a450aad0"></a>&nbsp; &nbsp;<a href="https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage"><img width="80" hight="80" alt="OneDrive Logo" src="https://github.com/user-attachments/assets/de3ca5fc-48db-49dd-8619-d838ab08ea5f"></a>&nbsp; &nbsp;<a href="https://www.zoom.com/"><img width="80" hight="80" alt="Zoom Logo" src="https://github.com/user-attachments/assets/5c66f4f7-a765-4ab9-81a3-87ad75df4418"></a>
-
 
 
 
