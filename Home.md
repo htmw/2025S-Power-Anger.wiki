@@ -141,11 +141,19 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [State Diagram](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Diagrams/State%20Diagram.png)
 
 ***
-## Personas
+# Additional Project Artifacts
+## Product Personas
 * [Persona One: The Independent Blind User](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Personas/1%20-%20The%20Independent%20Blind%20User%20%E2%80%8B.png)
 * [Persona Two: The Concerned Family Member​](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Personas/2%20-%20The%20Concerned%20Family%20Member%E2%80%8B.png)
 * [Persona Three: Partially sighted Teenager​](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Personas/3%20-%20Partially%20sighted%20Teenager%E2%80%8B.png)
 
+## User Stories
+* [View User Stories](NEED)
+* [Download User Stories](NEED)
+
+## Application Test Cases
+* [View Test Cases](NEED)
+* [Download Test Cases](NEED)
 ***
 
 ## Languages and Tools
