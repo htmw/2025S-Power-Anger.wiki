@@ -39,13 +39,37 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 | Backend Developer | Developer Lead​ | Quality Analyst​ | Frontend Developer​ |
 | Rm36294n@pace.edu​ | Vaibhav.thapliyal6@gmail.com​ | Mj34564n@pace.edu​ | Hs75142n@pace.edu​ |
 
-***
 ## Team Working Agreement
-* [Team Working Agreement (PDF)](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Team%20Agreement/Team%20agreement.pdf)
+* [View Team Working Agreement (PDF)](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Team%20Agreement/Team%20agreement.pdf)
+* [Download Team Working Agreement](NEED)
 
 ***
-## Sprint 2025 Deliverables
-### Presentation (Sprint Reviews)
+
+# GuideSense Final Artifacts
+## Final MVP Demo
+* [Watch MVP Demo Video](NEED)
+* [Download MVP Demo Video](NEED)
+
+## Application Manual
+### User Manual
+* [View User Manual](NEED)
+* [Download User Manual](NEED)
+
+### Deployment Manual
+* [View Deployment Manual](NEED)
+* [Download Deployment Manual](NEED)
+
+### API Documentation
+* [View API Documentation](NEED)
+* [Download API Documentation](NEED)
+
+### GuideSense Technical Paper
+* [View Technical Paper](NEED)
+* [Download Technical Paper](NEED)
+
+***
+# CS691 - Sprint 2025 Deliverables
+## Presentation (Sprint Reviews)
 
 ### Sprint 0
 * [Watch Deliverable 1 Presentation Recording](https://www.youtube.com/watch?v=1IR48LZUeLI)
@@ -66,6 +90,14 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [Download Deliverable 3 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20-%20Presentation.mp4)
 * [View Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20-%20Presentation.pdf)
 * [Download Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20-%20Presentation%20(1).pptx)
+
+### Sprint 3
+* [Watch Deliverable 4 Presentation Recording](https://www.youtube.com/watch?v=tmw7d6KcAX0)
+* [Download Deliverable 4 Presentation Recording](NEED)
+* [View Deliverable 4 Presentation Slides](NEED)
+* [Download Deliverable 4 Presentation Slides](NEED)
+* [View Deliverable 4 Demo](NEED)
+* [Download Deliverable 4 Demo](NEED)
 
 ***
 ## Sprint Planning
@@ -94,6 +126,10 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ### Sprint 2
 * [Watch Retrospective 2 Recording](https://www.youtube.com/watch?v=ebyzGw_5c5g)
 * [Download Retrospective 2 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20Retrospective.mp4)
+
+### Sprint 3
+* [Watch Retrospective 3 Recording](https://www.youtube.com/watch?v=45YtN2r7qI8)
+* [Download Retrospective 3 Recording](NEED)
 
 ***
 ## Design Diagrams
