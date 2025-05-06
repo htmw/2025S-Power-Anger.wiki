@@ -43,34 +43,34 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 
 | | | | |
 |:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|
-|<img width="180" hight="180" alt="Rushabh" src="https://github.com/user-attachments/assets/435146ae-7411-4d73-b4c5-edf2a4584057">|<img width="180" hight="180" alt="person2" src="https://github.com/user-attachments/assets/d733e721-cdb6-4c58-acf9-c680b706fb51">|<img width="180" hight="180" alt="Min" src="https://github.com/user-attachments/assets/c94eeee6-8f70-48be-a07d-8bc10f06e05c">|<img width="180" hight="180" alt="Hrishikesh" src="https://github.com/user-attachments/assets/1fb65afa-2725-4399-b562-ecc90c6057f8">|
+|<img width="180" hight="180" alt="Rushabh" src="https://github.com/user-attachments/assets/435146ae-7411-4d73-b4c5-edf2a4584057">|<img width="180" hight="180" alt="Vaibhav" src="https://github.com/user-attachments/assets/d733e721-cdb6-4c58-acf9-c680b706fb51">|<img width="180" hight="180" alt="Min" src="https://github.com/user-attachments/assets/c94eeee6-8f70-48be-a07d-8bc10f06e05c">|<img width="180" hight="180" alt="Hrishikesh" src="https://github.com/user-attachments/assets/1fb65afa-2725-4399-b562-ecc90c6057f8">|
 | Rushabh Makwana​ | Vaibhav Thapliyal​ | Min Jung​ | Hrishikesh Shah​ |
 | Backend Developer | Developer Lead​ | Quality Analyst​ | Frontend Developer​ |
 | Rm36294n@pace.edu​ | Vaibhav.thapliyal6@gmail.com​ | Mj34564n@pace.edu​ | Hs75142n@pace.edu​ |
 
 ## Team Working Agreement
-* [View Team Working Agreement (PDF)](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Team%20Agreement/Team%20agreement.pdf)
-* [Download Team Working Agreement](NEED)
+* [View Team Working Agreement](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Team%20Agreement/Team%20agreement.pdf)
+* [Download Team Working Agreement](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Team%20Agreement/Team%20agreement.docx)
 
 ***
 
 # GuideSense Final Artifacts
 ## Final MVP Demo
-* [Watch MVP Demo Video](NEED)
+* [Watch MVP Demo Video](https://www.youtube.com/watch?v=mZWwf9uV3u4)
 * [Download MVP Demo Video](NEED)
 
 ## Application Manual
 ### User Manual
-* [View User Manual](NEED)
-* [Download User Manual](NEED)
+* [View User Manual](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GuideSense_User_Manual.pdf)
+* [Download User Manual](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GuideSense_User_Manual.docx)
 
 ### Deployment Manual
-* [View Deployment Manual](NEED)
-* [Download Deployment Manual](NEED)
+* [View Deployment Manual](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GuideSense_%20Installation%20Manual.pdf)
+* [Download Deployment Manual](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GuideSense_%20Installation%20Manual.docx)
 
 ### API Documentation
-* [View API Documentation](NEED)
-* [Download API Documentation](NEED)
+* [View API Documentation](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GuideSense_API_Documentation.pdf)
+* [Download API Documentation](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GuideSense_API_Documentation.docx)
 
 ### GuideSense Technical Paper
 * [View Technical Paper](NEED)
@@ -103,8 +103,8 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ### Sprint 3
 * [Watch Deliverable 4 Presentation Recording](https://www.youtube.com/watch?v=tmw7d6KcAX0)
 * [Download Deliverable 4 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/GuideSense%20-%20Sprint%203%20Presentation.mp4)
-* [View Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/Team%204_Sprint%203%20-%20Presentation%20Slides.pdf)
-* [Download Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/Team%204_Sprint%203%20-%20Presentation%20Slides.pptx)
+* [View Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/PowerAngers_Sprint%203%20-%20Presentation%20Slides.pdf)
+* [Download Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/PowerAngers_Sprint%203%20-%20Presentation%20Slides.pptx)
 * [View Deliverable 4 Demo](NEED)
 * [Download Deliverable 4 Demo](NEED)
 
