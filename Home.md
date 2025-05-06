@@ -96,7 +96,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 
 ### Sprint 2
 * [Watch Deliverable 3 Presentation Recording](https://www.youtube.com/watch?v=wJgU1YI7hFk)
-* [Download Deliverable 3 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20-%20Presentation.mp4)
+* [Download Deliverable 3 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/GuideSense_Sprint%202%20-%20Presentation.mp4)
 * [View Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/GuideSense_Sprint%202%20-%20Presentation.pdf)
 * [Download Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/GuideSense_Sprint%202%20-%20Presentation.pptx)
 
