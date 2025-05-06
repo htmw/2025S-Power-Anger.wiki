@@ -57,7 +57,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 # GuideSense Final Artifacts
 ## Final MVP Demo
 * [Watch MVP Demo Video](https://www.youtube.com/watch?v=mZWwf9uV3u4)
-* [Download MVP Demo Video](NEED)
+* [Download MVP Demo Video](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/GuideSense%20Final%20Demo.mp4)
 
 ## Application Manual
 ### User Manual
@@ -73,8 +73,8 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [Download API Documentation](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GuideSense_API_Documentation.docx)
 
 ### GuideSense Technical Paper
-* [View Technical Paper](NEED)
-* [Download Technical Paper](NEED)
+* [View Technical Paper](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GUIDESENSE_YOUR%20TRUSTED%20NAVIGATOR.pdf)
+* [Download Technical Paper](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Documentations/GUIDESENSE_YOUR%20TRUSTED%20NAVIGATOR.docx)
 
 ***
 # CS691 - Sprint 2025 Deliverables
@@ -97,8 +97,8 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 ### Sprint 2
 * [Watch Deliverable 3 Presentation Recording](https://www.youtube.com/watch?v=wJgU1YI7hFk)
 * [Download Deliverable 3 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20-%20Presentation.mp4)
-* [View Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20-%20Presentation.pdf)
-* [Download Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20-%20Presentation%20(1).pptx)
+* [View Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/GuideSense_Sprint%202%20-%20Presentation.pdf)
+* [Download Deliverable 3 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/GuideSense_Sprint%202%20-%20Presentation.pptx)
 
 ### Sprint 3
 * [Watch Deliverable 4 Presentation Recording](https://www.youtube.com/watch?v=tmw7d6KcAX0)
@@ -106,10 +106,14 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [View Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/PowerAngers_Sprint%203%20-%20Presentation%20Slides.pdf)
 * [Download Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/PowerAngers_Sprint%203%20-%20Presentation%20Slides.pptx)
 * [Watch Deliverable 4 Demo](https://www.youtube.com/watch?v=mZWwf9uV3u4&t=2s)
-* [Download Deliverable 4 Demo](NEED)
+* [Download Deliverable 4 Demo](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/GuideSense%20Final%20Demo.mp4)
 * [MVP Source Code](https://github.com/htmw/2025S-Power-Anger/blob/main/fastapi_server/main.py)
 
-## Sprint Burndown Charts and Completed Tasks
+## Sprint Burndown Charts
+* [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%201/Sprint%201%20Burndown%20Chat.png)
+* [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20Burndoen%20Chat.png)
+* [Sprint 3 Burndown Chart](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/Sprint%203%20Burndown%20Chat.png)
+* [Team Velocity & Committed Ratio](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/Team%20Velocity%20%26%20Committed%20Ratio%E2%80%8B.png)
 
 ***
 ## Sprint Planning
@@ -119,7 +123,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 
 ### Sprint 2
 * [Watch Sprint Planning 2 Recording](https://www.youtube.com/watch?v=Qo5n03xl1vA)
-* [Download Sprint Planning 2 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Spint%202%20-%20Sprint%20Planning.mp4)
+* [Download Sprint Planning 2 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/GuideSense_Spint%202%20-%20Sprint%20Planning.mp4)
 
 ### Sprint 3
 * [Watch Sprint Planning 3 Recording](https://www.youtube.com/watch?v=SpVIuD4nkQY)
@@ -137,7 +141,7 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 
 ### Sprint 2
 * [Watch Retrospective 2 Recording](https://www.youtube.com/watch?v=ebyzGw_5c5g)
-* [Download Retrospective 2 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/Sprint%202%20Retrospective.mp4)
+* [Download Retrospective 2 Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%202/GuideSense_Sprint%202%20Retrospective.mp4)
 
 ### Sprint 3
 * [Watch Retrospective 3 Recording](https://www.youtube.com/watch?v=45YtN2r7qI8)
