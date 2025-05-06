@@ -105,8 +105,11 @@ The goal is to provide a helpful, accessible, and dependable way for visually im
 * [Download Deliverable 4 Presentation Recording](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/GuideSense%20-%20Sprint%203%20Presentation.mp4)
 * [View Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/PowerAngers_Sprint%203%20-%20Presentation%20Slides.pdf)
 * [Download Deliverable 4 Presentation Slides](https://github.com/htmw/2025S-Power-Anger/blob/main/Documents/Sprint%203/PowerAngers_Sprint%203%20-%20Presentation%20Slides.pptx)
-* [View Deliverable 4 Demo](NEED)
+* [Watch Deliverable 4 Demo](https://www.youtube.com/watch?v=mZWwf9uV3u4&t=2s)
 * [Download Deliverable 4 Demo](NEED)
+* [MVP Source Code](https://github.com/htmw/2025S-Power-Anger/blob/main/fastapi_server/main.py)
+
+## Sprint Burndown Charts and Completed Tasks
 
 ***
 ## Sprint Planning
